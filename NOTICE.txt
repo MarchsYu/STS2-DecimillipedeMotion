@@ -1,4 +1,4 @@
-DecimillipedeMotion 0.4.14
+DecimillipedeMotion 0.4.15
 
 原版娘化皮肤和原立绘由 Kiteseven（kiteseven77）制作。
 https://github.com/kiteseven/decimillipede-feminization
